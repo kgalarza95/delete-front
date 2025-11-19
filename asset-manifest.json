@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/delete-front/static/css/main.84a03bc1.css",
+    "main.js": "/delete-front/static/js/main.2df8af0a.js",
+    "static/js/453.e36f066a.chunk.js": "/delete-front/static/js/453.e36f066a.chunk.js",
+    "index.html": "/delete-front/index.html",
+    "main.84a03bc1.css.map": "/delete-front/static/css/main.84a03bc1.css.map",
+    "main.2df8af0a.js.map": "/delete-front/static/js/main.2df8af0a.js.map",
+    "453.e36f066a.chunk.js.map": "/delete-front/static/js/453.e36f066a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84a03bc1.css",
+    "static/js/main.2df8af0a.js"
+  ]
+}
